@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Destiny Numerology - Personal Decision Guide</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --gold-primary: #D4AF37;
+            --gold-secondary: #F4D03F;
+            --gold-light: #FFE87C;
+            --gold-dark: #B8860B;
+            --dark-bg: #121212;
+            --card-bg: rgba(26, 26, 26, 0.9);
+            --text-light: #f5f5f5;
+            --text-muted: #aaa;
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(244, 208, 63, 0.05) 0%, transparent 20%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .gold-line {
+            height: 4px;
+            width: 200px;
+            background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+            margin: 10px auto 30px;
+            border-radius: 2px;
+        }
+        
+        h1 {
+            font-size: 3.2rem;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, var(--gold-primary), var(--gold-light));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+            animation: glow 3s infinite alternate;
+        }
+        
+        @keyframes glow {
+            0% { text-shadow: 0 5px 15px rgba(212, 175, 55, 0.2); }
+            100% { text-shadow: 0 5px 25px rgba(212, 175, 55, 0.5); }
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 800px;
+            margin: 0 auto 30px;
+            line-height: 1.6;
+        }
+        
+        /* Card Styles */
+        .card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.1);
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--gold-primary), var(--gold-dark));
+        }
+        
+        .card-title {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--gold-light);
+            display: flex;
+            align-items: center;
+        }
+        
+        .card-title i {
+            margin-right: 15px;
+            color: var(--gold-primary);
+        }
+        
+        /* Links Section */
+        .links-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .link-card {
+            background: linear-gradient(145deg, rgba(212, 175, 55, 0.1), rgba(26, 26, 26, 0.9));
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 180px;
+        }
+        
+        .link-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold-primary);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+        }
+        
+        .link-icon {
+            font-size: 2.5rem;
+            color: var(--gold-primary);
+            margin-bottom: 15px;
+        }
+        
+        .link-title {
+            font-size: 1.3rem;
+            color: var(--gold-light);
+            margin-bottom: 10px;
+        }
+        
+        .link-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        
+        /* Content Sections */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .content-item {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 25px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .content-item:hover {
+            border-color: var(--gold-primary);
+        }
+        
+        .content-item h3 {
+            color: var(--gold-light);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .content-item h3 i {
+            margin-right: 10px;
+            color: var(--gold-primary);
+        }
+        
+        .content-item ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .content-item li {
+            margin-bottom: 10px;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+        
+        .content-item li span {
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+        
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .floating {
+            animation: float 5s ease-in-out infinite;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .footer-links a {
+            color: var(--gold-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--gold-primary);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+            
+            .links-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Pulse Animation */
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="floating">Matrix Destiny Numerology</h1>
+            <div class="gold-line"></div>
+            <p class="subtitle">Unlock the power of numerology to guide your personal decisions in career, relationships, and personal growth. Discover your life path numbers and understand their profound influence on your destiny.</p>
+        </header>
+        
+        <section class="card">
+            <h2 class="card-title"><i class="fas fa-calculator"></i> How Matrix Destiny Can Help with Personal Decision-Making</h2>
+            <p>Matrix Destiny numerology is a powerful system that uses your birth date and name to calculate your life path, destiny, and soul urge numbers. These numbers provide deep insights into your personality, strengths, challenges, and life purpose.</p>
+            <p>By understanding your numerology chart, you can make better decisions aligned with your true self, navigate life transitions with confidence, and unlock your highest potential in all areas of life.</p>
+        </section>
+        
+        <section class="links-section">
+            <div class="link-card pulse" onclick="window.open('https://matrixdestiny.net/', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-calculator"></i>
+                </div>
+                <h3 class="link-title">Density Matrix Calculator</h3>
+                <p class="link-desc">Calculate your personal numerology matrix using your birth date and name to discover your life path, destiny, and soul urge numbers.</p>
+            </div>
+            
+            <div class="link-card" onclick="window.open('https://matrix-destiny-calculator.s3.eu-north-1.amazonaws.com/', '_blank')">
+                <div class="link-icon">
+                    <i class="fab fa-aws"></i>
+                </div>
+                <h3 class="link-title">AWS Hosted Calculator</h3>
+                <p class="link-desc">Access the advanced Matrix Destiny Calculator hosted on Amazon AWS for reliable, fast, and secure numerology calculations.</p>
+            </div>
+            
+            <div class="link-card" onclick="window.open('https://docs.google.com/spreadsheets/d/1TZGQj6pYflMwxT6P6ywGa8H7TcO8xd01LjSNFodW-lE/edit?usp=sharing', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-table"></i>
+                </div>
+                <h3 class="link-title">Request Indexing</h3>
+                <p class="link-desc">Submit your numerology data to our Google Sheets database for personalized analysis and future reference.</p>
+            </div>
+        </section>
+        
+        <section class="content-grid">
+            <div class="content-item">
+                <h3><i class="fas fa-briefcase"></i> Career Numerology Examples</h3>
+                <p>Your numerology chart reveals ideal career paths based on your innate talents and life purpose:</p>
+                <ul>
+                    <li><span>Life Path 1:</span> Leadership roles, entrepreneurship, and innovation</li>
+                    <li><span>Life Path 3:</span> Creative fields, communication, and arts</li>
+                    <li><span>Life Path 7:</span> Research, analysis, and spiritual pursuits</li>
+                    <li><span>Life Path 8:</span> Business, finance, and executive positions</li>
+                    <li><span>Destiny Number 5:</span> Careers with freedom, travel, and variety</li>
+                </ul>
+                <p>Use your Matrix Destiny numbers to choose careers that align with your core vibrations.</p>
+            </div>
+            
+            <div class="content-item">
+                <h3><i class="fas fa-heart"></i> Relationship Numerology Examples</h3>
+                <p>Numerology compatibility helps you understand relationship dynamics:</p>
+                <ul>
+                    <li><span>Life Path Compatibility:</span> Some numbers naturally harmonize better than others</li>
+                    <li><span>Expression Numbers:</span> Reveal communication styles and emotional needs</li>
+                    <li><span>Soul Urge Numbers:</span> Show inner desires and relationship expectations</li>
+                    <li><span>Birth Day Numbers:</span> Influence personality traits in relationships</li>
+                </ul>
+                <p>Calculate both partners' charts to understand strengths and growth areas in your relationship.</p>
+            </div>
+            
+            <div class="content-item">
+                <h3><i class="fas fa-seedling"></i> Personal Growth Numerology</h3>
+                <p>Your numerology chart highlights areas for personal development:</p>
+                <ul>
+                    <li><span>Challenges Numbers:</span> Reveal life lessons and growth opportunities</li>
+                    <li><span>Maturity Number:</span> Shows your evolving self in later life</li>
+                    <li><span>Personal Year Cycle:</span> Guides what to focus on each year</li>
+                    <li><span>Karmic Lessons:</span> Numbers missing from your chart indicate lessons to learn</li>
+                </ul>
+                <p>Align your personal development efforts with your numerological blueprint for maximum growth.</p>
+            </div>
+        </section>
+        
+        <section class="card">
+            <h2 class="card-title"><i class="fas fa-star"></i> Getting Started with Matrix Destiny</h2>
+            <p>To begin your numerology journey, follow these steps:</p>
+            <ol style="margin-left: 20px; margin-top: 15px;">
+                <li>Visit the <a href="https://matrixdestiny.net/" target="_blank" style="color: var(--gold-light); text-decoration: none;">Density Matrix Calculator</a> to generate your personal numerology chart</li>
+                <li>Analyze your core numbers: Life Path, Destiny, Soul Urge, and Personality</li>
+                <li>Use the <a href="https://matrix-destiny-calculator.s3.eu-north-1.amazonaws.com/" target="_blank" style="color: var(--gold-light); text-decoration: none;">AWS Hosted Calculator</a> for advanced calculations</li>
+                <li>Record your findings in the <a href="https://docs.google.com/spreadsheets/d/1TZGQj6pYflMwxT6P6ywGa8H7TcO8xd01LjSNFodW-lE/edit?usp=sharing" target="_blank" style="color: var(--gold-light); text-decoration: none;">Request indexing</a> Google Sheet for future reference</li>
+                <li>Apply the insights to your career decisions, relationships, and personal growth plans</li>
+            </ol>
+        </section>
+        
+        <footer>
+            <p>Matrix Destiny Numerology Guide &copy; 2023 | Unlock Your Life's Potential Through Numbers</p>
+            <div class="footer-links">
+                <a href="https://matrixdestiny.net/" target="_blank">Density Matrix Calculator</a>
+                <a href="https://matrix-destiny-calculator.s3.eu-north-1.amazonaws.com/" target="_blank">AWS Calculator</a>
+                <a href="https://docs.google.com/spreadsheets/d/1TZGQj6pYflMwxT6P6ywGa8H7TcO8xd01LjSNFodW-lE/edit?usp=sharing" target="_blank">Request Indexing</a>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.8rem;">This site is for educational purposes. Numerology should be used as a guide, not a definitive predictor of life events.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Add hover effects to cards
+        document.querySelectorAll('.link-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-8px)';
+                this.style.borderColor = 'var(--gold-primary)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.borderColor = 'rgba(212, 175, 55, 0.2)';
+            });
+        });
+        
+        // Add scroll animation
+        window.addEventListener('scroll', function() {
+            const cards = document.querySelectorAll('.card, .content-item');
+            const windowHeight = window.innerHeight;
+            
+            cards.forEach(card => {
+                const cardTop = card.getBoundingClientRect().top;
+                
+                if (cardTop < windowHeight - 100) {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }
+            });
+        });
+        
+        // Initialize card positions for animation
+        document.querySelectorAll('.card, .content-item').forEach(card => {
+            card.style.opacity = '0.7';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        });
+        
+        // Trigger initial animation
+        window.dispatchEvent(new Event('scroll'));
+        
+        // Add click effect to link cards
+        document.querySelectorAll('.link-card').forEach(card => {
+            card.addEventListener('click', function() {
+                this.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 150);
+            });
+        });
+    </script>
+</body>
+</html>
